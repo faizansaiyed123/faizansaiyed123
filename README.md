@@ -202,6 +202,7 @@ These release pages provide public evidence that the contributions reached publi
 
 Merged contributions to established projects:
 
+- [**Plane #9958 — Fix API support for module sort order updates**](https://github.com/makeplane/plane/pull/9958) — allowed `sort_order` in the public module PATCH request, kept module creation unchanged, and added contract coverage proving the value persists and changes manual module ordering through `modules-lite?order_by=sort_order` (**Python · Django · REST API · PostgreSQL · Pytest · Contract testing**). Merged on December 11, 2026 (UTC).
 - [**Sentry Python #8355 — Set the `gen_ai.operation.name` attribute for Cohere**](https://github.com/getsentry/sentry-python/pull/8355) — added the operation-name attribute for non-streaming chat, streaming chat, and embedding spans, with regression assertions across the Cohere integration tests (**Python · OpenTelemetry · Sentry SDK · Instrumentation · Pytest**). Merged on December 2, 2026 (UTC).
 - [**ci-agent-audit #76 — Add GitLab CI benchmark cases**](https://github.com/layer8labs8/ci-agent-audit/pull/76) — added four synthetic GitLab CI benchmark cases covering job-level variable taint, safe job-level overrides, multiline script detection, and mixed pinned/unpinned MCP packages; updated the README benchmark totals from 123 to 127 (**Python · GitLab CI · AI agent security · YAML · Benchmarking · Regression testing**). Merged on December 1, 2026 (UTC).
 
